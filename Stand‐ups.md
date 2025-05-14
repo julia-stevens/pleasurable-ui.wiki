@@ -1,8 +1,8 @@
 # Woensdag 14-5-25
 
 ### Amber:
-GEDAAN: styleguide en UI components figma <br>
-DOEN: 
+GEDAAN: Bezig geweest met styleguide waarin de kleuren, UI componenten, typografie en belangrijke elementen ontworpen zijn. <br>
+DOEN: Styleguide feedback verwerken, footer & header afmaken en bookmark functies + webinar overzichtspagina maken.
 
 ### Anouk:
 GEDAAN: stylesheet css <br>
