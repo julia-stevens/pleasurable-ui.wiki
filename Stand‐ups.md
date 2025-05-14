@@ -17,5 +17,5 @@ GEDAAN: routes en views opgezet in server + design Figma speaker pagina <br>
 DOEN: verder werken aan speaker pagina + speaker detail pagina + speaker functie
 
 ### Kim:
-GEDAAN: - 
+GEDAAN: - <br>
 DOEN: - 
