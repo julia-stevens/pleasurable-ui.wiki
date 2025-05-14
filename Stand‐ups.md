@@ -1,18 +1,21 @@
 ## Woensdag 14-5-25
 
-### Amber
+### Amber:
 GEDAAN: styleguide en UI components figma <br>
 DOEN: 
 
-### Anouk
+### Anouk:
 GEDAAN: stylesheet css <br>
 DOEN: ui components css zetten + home ontwerp figma + webinar detail ontwerp figma + begin in code home en webinar detail
 
-### Halima
+### Halima:
 GEDAAN: - <br>
 DOEN:
 
-### Julia
+### Julia:
 GEDAAN: routes en views opgezet in server + design Figma speaker pagina <br>
 DOEN: verder werken aan speaker pagina + speaker detail pagina + speaker functie
 
+### Kim:
+GEDAAN: - 
+DOEN: - 
