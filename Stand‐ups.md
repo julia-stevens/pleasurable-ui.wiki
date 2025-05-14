@@ -6,7 +6,7 @@ DOEN:
 
 ### Anouk
 GEDAAN: stylesheet css <br>
-DOEN: ui components css zetten, home ontwerp figma, webinar detail ontwerp figma, begin in code home en webinar detail
+DOEN: ui components css zetten + home ontwerp figma + webinar detail ontwerp figma + begin in code home en webinar detail
 
 ### Halima
 GEDAAN: - <br>
