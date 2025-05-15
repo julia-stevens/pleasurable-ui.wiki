@@ -19,3 +19,25 @@ DOEN: verder werken aan speaker pagina + speaker detail pagina + speaker functie
 ### Kim:
 GEDAAN: - <br>
 DOEN: - 
+
+# Donderdag 15-5-25
+
+### Amber:
+GEDAAN: header & footer + bookmark functie webinar overzichtspagina <br>
+DOEN: vandaag mergen & CSS
+
+### Anouk:
+GEDAAN: schetsen + in Figma home en detail pagina's <br>
+DOEN: verder met deze pagina's in HTML en CSS
+
+### Halima:
+GEDAAN: server laag gedaan & gepusht & wat werk in Figma <br>
+DOEN: pagina's verder ontwerpen in Figma
+
+### Julia:
+GEDAAN: pagina's ontworpen & HTML <br>
+DOEN: vandaag verder met CSS & bookmark functionaliteit speakers
+
+### Kim:
+GEDAAN: - <br>
+DOEN: - 
