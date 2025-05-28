@@ -4,13 +4,13 @@
 
 ### Wat is er gemaakt?
 
-Voor dit project hebben wij een interactieve en informatieve webapplicatie ontwikkeld voor het Antoni van Leeuwenhoek en het Kenemkes ziekenhuis. De website is specifiek ontworpen voor artsen uit Nederland en Indonesië, met als doel kennisdeling en samenwerking over landsgrenzen heen te bevorderen.
+Voor dit project hebben wij een interactieve en informatieve webapplicatie ontwikkeld voor het Antoni van Leeuwenhoek en het Kenemkes ziekenhuis. De website is specifiek ontworpen voor artsen uit Nederland en Indonesië, met als doel kennisdeling en samenwerking over landsgrenzen heen te verbeteren.
 
-Gebruikers van de website – voornamelijk medisch specialisten – kunnen live of opgenomen webinars bekijken, deze opslaan in hun persoonlijke kijklijst (bookmarkfunctie) en actief deelnemen door reacties te plaatsen. Daarnaast bevat het platform profielen van sprekers en artsen, waardoor gebruikers meer context en achtergrondinformatie krijgen bij de sessies.
+Gebruikers van de website (voornamelijk medisch specialisten) kunnen live of opgenomen webinars bekijken, deze opslaan in hun persoonlijke kijklijst (bookmarkfunctie) en actief deelnemen door reacties te plaatsen. Daarnaast bevat het platform profielen van sprekers en artsen, waardoor gebruikers meer context en achtergrondinformatie krijgen bij de sessies.
 
-Een unieke functie van de applicatie is het delen van *contouring*-beelden: medische afbeeldingen waarop andere artsen feedback kunnen geven of vragen kunnen stellen. Deze interactie draagt bij aan verdieping van kennis en verbetering van klinische vaardigheden.
+Een unieke functie van de applicatie is het delen van contouring beelden. Dit zijn medische afbeeldingen waarop andere artsen feedback kunnen geven of vragen kunnen stellen. Deze interactie draagt bij aan verdieping van kennis en verbetering van medische vaardigheden.
 
-Het platform fungeert als een digitaal leer- en samenwerkingscentrum, waar medische professionals ervaringen kunnen uitwisselen, kennis kunnen verdiepen en een brug kunnen slaan tussen verschillende culturen en werkwijzen.
+Het platform fungeert als een digitaal leer- en samenwerkingscentrum, waar medische professionals ervaringen kunnen uitwisselen, kennis kunnen verdiepen en verschillende culturen en werkwijzen kunnen toepassen.
 
 Live link: https://edu.nl/xyg48
 
